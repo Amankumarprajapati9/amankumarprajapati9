@@ -151,8 +151,8 @@
 
 <!-- studio:socials w=50 -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/amankumarprajapati/"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" width="11.9%" /></a>
-  <a href="https://personal-portfolio-aman-kumar.netlify.app/"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" width="11.9%" /></a>
+  <a href="https://www.linkedin.com/in/amankumarprajapati"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" width="11.9%" /></a>
+  <a href="https://personal-portfolio-aman-kumar.netlify.app"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" width="11.9%" /></a>
   <a href="mailto:aman.kumar.scholar@gmail.com"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-email-flat-square.svg?style=flat-square" alt="Email" width="11.9%" /></a>
-  <a href="https://leetcode.com/u/Aman_kumar9/"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-leetcode-flat-square.svg?style=flat-square" alt="LeetCode" width="11.9%" /></a>
+  <a href="https://leetcode.com/u/Aman_kumar9"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/badge-leetcode-flat-square.svg?style=flat-square" alt="LeetCode" width="11.9%" /></a>
 </p>
