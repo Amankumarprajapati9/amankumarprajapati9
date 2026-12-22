@@ -139,11 +139,11 @@
     </td>
   </tr>
   <tr>
-    <td width="64" valign="top"><a href="https://coursera.org/share/efe561befaf09a7593c3fd34bada3eb2"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/logo-google.svg" alt="Google Cloud: Git and GitHub · 2024" width="56" height="56" /></a></td>
+    <td width="64" valign="top"><a href="https://coursera.org/share/efe561befaf09a7593c3fd34bada3eb2"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/logo-google.svg" alt="Google Cloud: Git and GitHub · 2026" width="56" height="56" /></a></td>
     <td valign="top">
     <b>Git and GitHub</b><br />
     Google Cloud<br />
-    <sub>Issued 2024</sub><br />
+    <sub>Issued 2026</sub><br />
     <a href="https://coursera.org/share/efe561befaf09a7593c3fd34bada3eb2"><img src="https://raw.githubusercontent.com/amankumarprajapati9/amankumarprajapati9/main/profile-assets/show-credential-blue.svg" alt="Show credential" /></a>
     </td>
   </tr>
